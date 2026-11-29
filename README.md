@@ -63,26 +63,58 @@ This capstone project explores a simulated diabetes cohort of 1,500 patients acr
 
 #### Predictive Modelling – Python
 
-- Logistic Regression
+Classification models were developed, optimised and compared using Logistic Regression and XGBoost.
+
+##### Logistic Regression - Feature Coefficients
+
+Analysis of the leading model coefficients to examine the direction and magnitude of feature associations with the predicted outcome.
+
+![Top 10 Coefficients](images/top10_coefficients.png)
+
+##### XGBoost & Hyperparameter tuning
+Development and optimisation of the XGBoost classification model through hyperparameter tuning.
+
+##### Cross-validation
+Cross-validation was used to assess model performance and generalisability.
+
+##### Model evaluation and comparison
+
+Comparison of classification performance using confusion matrices for the three model configurations.
+
+**Logistic Regression - confusion Matrix**
 ![Logistic Regression](images/Matrice_confusion_Rl.png)
 
-- Optimised XGBoost
+**Baseline XGBoost - Confusion Matrix**
+![XGBoost](images/matrice_confusion_XGB.png)
 
-- Hyperparameter tuning
+**Optimised XGBoost - Confusion Matrix**
+![Optimised XGBoost](images/matrice_confusion_XGB_Opt.png)
 
-- Cross-validation
-
-- Model evaluation and comparison
+---
 
 #### Model Explainability
+SHAP (SHapley Additive exPlanations) was used to interpret model predictions and examine the contributions of input variables.
+#### Global Feature Importance
+The SHAP bar plot summarises the overall importance of input features based on their mean absolute SHAP values.
+![SHAP Barplot](images/SHAP_Barplot.png)
 
-SHAP explanations
+The SHAP beeswarm plot illustrates the distribution, magnitude and direction of feature contributions across observations.
+![SHAP Beeswarm](images/SHAP_Beeswarm.png)
 
-Waterfall plots
+#### Feature Contributions and Dependance Analysis
+SHAP dependence plots examine the relationship between individual feature values and their contributions to model predictions.
 
-Interpretation of individual predictions
+**FTO Feature Analysis**
+![SHAP FTO](images/SHAP_Scatter_FTO.png)
 
-Analysis of input variable contributions
+**IRS1 Feature Analysis**
+![SHAP IRS1](images/SHAP_Scatter_IRS1.png)
+
+#### Individual Prediction Explainability
+The SHAP waterfall plot illustrates how individual feature contributions move a prediction from the model's baseline value to its final output.
+
+![SHAP Waterfall](images/SHAP_Waterfall.png)
+
 
 ### 6. Key Skills Demonstrated
 
