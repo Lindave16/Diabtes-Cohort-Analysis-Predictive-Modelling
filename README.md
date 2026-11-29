@@ -80,6 +80,7 @@ Cross-validation was used to assess model performance and generalisability.
 ##### Model evaluation and comparison
 
 Comparison of classification performance using confusion matrices for the three model configurations.
+[View Model Performance Comparison](Python/nom_du_notebook.ipynb)
 
 **Logistic Regression - confusion Matrix**
 ![Logistic Regression](images/Matrice_confusion_Rl.png)
