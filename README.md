@@ -64,6 +64,7 @@ This capstone project explores a simulated diabetes cohort of 1,500 patients acr
 #### Predictive Modelling – Python
 
 - Logistic Regression
+![Logistic Regression](images/Matrice_confusion_Rl.png)
 
 - Optimised XGBoost
 
